@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Panel Bot Aryo</title>
+<style>
+body{
+  margin:0;
+  font-family:Arial;
+  background:#0f0f0f;
+  color:white;
+  text-align:center;
+}
+
+.header{
+  padding:30px;
+  background:#1a1a1a;
+  font-size:28px;
+  font-weight:bold;
+}
+
+.card{
+  background:#1f1f1f;
+  margin:20px;
+  padding:20px;
+  border-radius:10px;
+}
+
+button{
+  padding:12px 25px;
+  border:none;
+  background:#00ffcc;
+  border-radius:8px;
+  font-weight:bold;
+}
+</style>
+</head>
+<body>
+
+<div class="header">MAS ARYO FVNKY PANEL</div>
+
+<div class="card">
+  <h2>Panel 7 Hari</h2>
+  <p>Rp 5.000</p>
+  <button onclick="order('Panel 7 Hari - 5k')">Order</button>
+</div>
+
+<div class="card">
+  <h2>Panel 30 Hari</h2>
+  <p>Rp 15.000</p>
+  <button onclick="order('Panel 30 Hari - 15k')">Order</button>
+</div>
+
+<script>
+function order(paket){
+  let nomor = "628XXXXXXXXXX"; // GANTI NOMOR LO
+  let pesan = "Halo, saya mau order " + paket;
+  window.open("https://wa.me/" + nomor + "?text=" + encodeURIComponent(pesan));
+}
+</script>
+
+</body>
+</html>
